@@ -1,0 +1,22 @@
+# Node / Vite / React
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Spring Boot / Java (Maven & Gradle)
+target/
+build/
+.gradle/
+*.jar
+*.war
+
+# IDEs & OS
+.idea/
+.vscode/
+.DS_Store
