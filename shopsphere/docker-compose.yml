@@ -1,0 +1,15 @@
+services:
+  pgvector:
+    image: pgvector/pgvector:pg16
+    container_name: shopsphere_pgvector
+    ports:
+      - "5434:5432"
+    environment:
+      - POSTGRES_USER=postgres
+      - POSTGRES_PASSWORD=postgres
+      - POSTGRES_DB=shopsphere
+    volumes:
+      - shopsphere_pgdata:/var/lib/postgresql/data
+
+volumes:
+  shopsphere_pgdata:
